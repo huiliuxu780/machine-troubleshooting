@@ -1,11 +1,11 @@
 # Release Manifest
 
-- Generated at: `2026-05-16T16:55:23.590716+00:00`
+- Generated at: `2026-05-16T16:59:32.384157+00:00`
 - Branch: `main`
-- Commit: `eb574f68a05ade3c416fc4abd81083541c67f426`
+- Commit: `b9877529bec21a217740f5e205679469e8e7769d`
 - Package: `machine-troubleshooting-skills/dist/production-pilot-package.zip`
-- Tracked files: `759`
-- Packaged files: `758`
+- Tracked files: `760`
+- Packaged files: `759`
 
 ## Pilot Gate
 

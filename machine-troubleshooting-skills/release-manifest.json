@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-05-16T16:55:23.590716+00:00",
+  "generated_at": "2026-05-16T16:59:32.384157+00:00",
   "branch": "main",
-  "commit": "eb574f68a05ade3c416fc4abd81083541c67f426",
+  "commit": "b9877529bec21a217740f5e205679469e8e7769d",
   "package": "machine-troubleshooting-skills/dist/production-pilot-package.zip",
-  "tracked_files": 759,
-  "packaged_files": 758,
+  "tracked_files": 760,
+  "packaged_files": 759,
   "source_only_prefixes_excluded": [
     "source-ppts/raw/",
     "source-ppts/extracted-text/",
