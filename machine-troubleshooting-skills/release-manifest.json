@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-05-16T16:52:30.274514+00:00",
+  "branch": "main",
+  "commit": "141b082b0a30f883888445c99860dcebe9a4540d",
+  "package": "machine-troubleshooting-skills/dist/production-pilot-package.zip",
+  "tracked_files": 497,
+  "packaged_files": 499,
+  "source_only_prefixes_excluded": [
+    "source-ppts/raw/",
+    "source-ppts/extracted-text/",
+    "source-ppts/extracted-references/"
+  ],
+  "pilot_gate": {
+    "exit_code": 0,
+    "blockers": 0,
+    "warnings": 2,
+    "child_skills": 234,
+    "device_routers": 35
+  },
+  "strict_gate": {
+    "exit_code": 1,
+    "blockers": 1,
+    "warnings": 2,
+    "expected_to_fail_until_converted": true
+  }
+}

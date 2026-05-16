@@ -32,7 +32,7 @@
 | all references linked | PASS | 15 linked, 0 unlinked |
 | reference parse coverage | PASS | {'parsed_basic_pdf_text': 12, 'parsed_xlsx_xml': 2, 'metadata_only': 1} |
 | png parse boundary | WARN | 1 PNG remains metadata-only and must not be treated as decoded fault logic |
-| zip integrity | PASS | 8 zip files checked |
+| zip integrity | PASS | 9 zip files checked |
 | stale readiness wording | PASS | 0 files with stale wording |
 | generated TODO markers | PASS | 0 generated/documentation files with TODO/TBD/FIXME |
 
