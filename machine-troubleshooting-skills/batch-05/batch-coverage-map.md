@@ -1,0 +1,37 @@
+# Batch Coverage Map
+
+| Device | Entry | Skill | Status | Source |
+| --- | --- | --- | --- | --- |
+| 蒸箱 | 不通电 | `steam-oven-no-power` | partial | `zip-new-folder/新建文件夹/09-蒸箱故障树_V1.0.pptx` |
+| 蒸箱 | 不工作 | `steam-oven-not-working` | partial | `zip-new-folder/新建文件夹/09-蒸箱故障树_V1.0.pptx` |
+| 蒸箱 | 显示异常 | `steam-oven-display-error` | partial | `zip-new-folder/新建文件夹/09-蒸箱故障树_V1.0.pptx` |
+| 蒸箱 | 门问题 | `steam-oven-door-problem` | partial | `zip-new-folder/新建文件夹/09-蒸箱故障树_V1.0.pptx` |
+| 蒸箱 | 按键问题 | `steam-oven-button-problem` | partial | `zip-new-folder/新建文件夹/09-蒸箱故障树_V1.0.pptx` |
+| 蒸箱 | 漏水 | `steam-oven-water-leak` | partial | `zip-new-folder/新建文件夹/09-蒸箱故障树_V1.0.pptx` |
+| 蒸箱 | 水路/出水问题 | `steam-oven-water-output` | partial | `zip-new-folder/新建文件夹/09-蒸箱故障树_V1.0.pptx` |
+| 普通冰箱 | 不通电 | `standard-refrigerator-no-power` | partial | `zip-new-folder/新建文件夹/1.普通冰箱故障树_V1.0.pptx` |
+| 普通冰箱 | 不工作 | `standard-refrigerator-not-working` | partial | `zip-new-folder/新建文件夹/1.普通冰箱故障树_V1.0.pptx` |
+| 普通冰箱 | 显示异常 | `standard-refrigerator-display-error` | partial | `zip-new-folder/新建文件夹/1.普通冰箱故障树_V1.0.pptx` |
+| 普通冰箱 | 门问题 | `standard-refrigerator-door-problem` | partial | `zip-new-folder/新建文件夹/1.普通冰箱故障树_V1.0.pptx` |
+| 普通冰箱 | 照明灯不亮 | `standard-refrigerator-light-not-working` | partial | `zip-new-folder/新建文件夹/1.普通冰箱故障树_V1.0.pptx` |
+| 普通冰箱 | 配件/附件 | `standard-refrigerator-accessory` | partial | `zip-new-folder/新建文件夹/1.普通冰箱故障树_V1.0.pptx` |
+| 烤箱 | 不通电 | `oven-no-power` | partial | `zip-new-folder/新建文件夹/10-烤箱故障树_V1.0.pptx` |
+| 烤箱 | 加热异常 | `oven-heating-abnormal` | partial | `zip-new-folder/新建文件夹/10-烤箱故障树_V1.0.pptx` |
+| 烤箱 | 显示异常 | `oven-display-error` | partial | `zip-new-folder/新建文件夹/10-烤箱故障树_V1.0.pptx` |
+| 烤箱 | 按键问题 | `oven-button-problem` | partial | `zip-new-folder/新建文件夹/10-烤箱故障树_V1.0.pptx` |
+| 洗碗机 | 不工作 | `dishwasher-not-working` | partial | `zip-new-folder/新建文件夹/11-洗碗机故障树_V1.0.pptx` |
+| 洗碗机 | 显示异常 | `dishwasher-display-error` | partial | `zip-new-folder/新建文件夹/11-洗碗机故障树_V1.0.pptx` |
+| 洗碗机 | 声音问题 | `dishwasher-noise` | partial | `zip-new-folder/新建文件夹/11-洗碗机故障树_V1.0.pptx` |
+| 洗碗机 | 门问题 | `dishwasher-door-problem` | partial | `zip-new-folder/新建文件夹/11-洗碗机故障树_V1.0.pptx` |
+| 洗碗机 | 按键问题 | `dishwasher-button-problem` | partial | `zip-new-folder/新建文件夹/11-洗碗机故障树_V1.0.pptx` |
+| 洗碗机 | 漏水 | `dishwasher-water-leak` | partial | `zip-new-folder/新建文件夹/11-洗碗机故障树_V1.0.pptx` |
+| 洗碗机 | 水路/出水问题 | `dishwasher-water-output` | partial | `zip-new-folder/新建文件夹/11-洗碗机故障树_V1.0.pptx` |
+| 微波炉 | 不通电 | `microwave-oven-no-power` | partial | `zip-new-folder/新建文件夹/15-微波炉故障树_V1.0.pptx` |
+| 微波炉 | 不工作 | `microwave-oven-not-working` | partial | `zip-new-folder/新建文件夹/15-微波炉故障树_V1.0.pptx` |
+| 微波炉 | 加热异常 | `microwave-oven-heating-abnormal` | partial | `zip-new-folder/新建文件夹/15-微波炉故障树_V1.0.pptx` |
+| 微波炉 | 显示异常 | `microwave-oven-display-error` | partial | `zip-new-folder/新建文件夹/15-微波炉故障树_V1.0.pptx` |
+| 微波炉 | 声音问题 | `microwave-oven-noise` | partial | `zip-new-folder/新建文件夹/15-微波炉故障树_V1.0.pptx` |
+| 微波炉 | 门问题 | `microwave-oven-door-problem` | partial | `zip-new-folder/新建文件夹/15-微波炉故障树_V1.0.pptx` |
+| 微波炉 | 照明灯不亮 | `microwave-oven-light-not-working` | partial | `zip-new-folder/新建文件夹/15-微波炉故障树_V1.0.pptx` |
+| 微波炉 | 圆盘不转 | `microwave-oven-turntable-not-rotating` | partial | `zip-new-folder/新建文件夹/15-微波炉故障树_V1.0.pptx` |
+| 微波炉 | 烧烤功能异常 | `microwave-oven-grill-abnormal` | partial | `zip-new-folder/新建文件夹/15-微波炉故障树_V1.0.pptx` |

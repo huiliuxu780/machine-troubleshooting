@@ -1,0 +1,27 @@
+---
+name: steam-oven-router
+description: Route 蒸箱 user faults to source-derived child skills.
+---
+
+# 蒸箱 Device Router
+
+## Source
+
+```yaml
+source_batch: batch-08
+source_file: zip-new-folder/新建文件夹/抽屉蒸箱_V1.0.pptx
+extracted_text: source-ppts/extracted-text/zip-new-folder_新建文件夹_抽屉蒸箱_V1.0.md
+conversion_status: partial
+```
+
+## Routing Table
+
+| User Signal | Source Keywords | Target Skill |
+| --- | --- | --- |
+| 不通电 | 不通电, 没电, 无电, 不显示 | `steam-oven-no-power` |
+| 显示异常 | 显示异常, 故障代码, E代码, E 代码, 异常显示, 显示 | `steam-oven-display-error` |
+| 门问题 | 门打不开, 门关不上, 门关不严, 门体, 门 | `steam-oven-door-problem` |
+
+## Fallback
+
+If multiple symptoms are present, first collect the device model, visible error code, power/display state, and the user's highest-priority symptom. If the route is still ambiguous, set `needs_manual_triage: true`.
