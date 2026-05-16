@@ -1,0 +1,69 @@
+---
+name: stand-mixer-no-power-flow
+device_type: 厨师机
+issue_type: 不通电
+source_batch: batch-07
+source_file: zip-new-folder/新建文件夹/厨师机_V_1.0.pptx
+needs_source_confirmation: true
+entry_keywords:
+  - "厨师机"
+  - "不通电"
+  - "没电"
+  - "不显示"
+---
+
+# 厨师机 - 不通电
+
+## Trigger Keywords
+
+- 厨师机
+- 不通电
+- 没电
+- 不显示
+
+## Flow
+
+```mermaid
+flowchart TD
+  start["不通电"]
+  n001["建议专业的电工或者物业检查家中电源"]
+  n002["跳转至“"]
+  n003{"使用电吹风等小家电测试一下机器电源插座是否有电"}
+  n004{"？"}
+  n005{"不工作"}
+  n006{"高速接口"}
+  n007["旋转臂按钮弹起"]
+  n008["旋转臂按钮未弹起"]
+  n009{"看一下旋转臂旁边的方形按钮是否已经弹起？"}
+  n010{"使用的是高速接口、中、速接口还是低速接口？"}
+  n011{"检查接口处的部件是否安装到位？（如搅拌碗、打发桨、搅拌杯、切丝附件等"}
+  n012{"将中"}
+  r001["结果：unknown"]
+  start --> n001
+  n001 --> n002
+  n002 --> n003
+  n003 --> n004
+  n004 --> n005
+  n005 -->|不工作| n006
+  n006 -->|高速接口| n007
+  n007 --> n008
+  n008 --> n009
+  n009 --> n010
+  n010 --> n011
+  n011 --> n012
+  n012 --> r001
+```
+
+## Results
+
+| Result Node | Result Type | DC Code | Video Required |
+| --- | --- | --- | --- |
+| r001 | unknown | 111100000000, MUMX50GXCN | false |
+
+## Source Trace
+
+- Source slide: Slide 2, Slide 3, Slide 4
+- Original extracted text: `source-ppts/extracted-text/zip-new-folder_新建文件夹_厨师机_V_1.0.md`
+- Original generated skill: `machine-troubleshooting-skills/batch-07/stand-mixer-skill-pack-v1/skills/stand-mixer-no-power.md`
+- Conversion status: `partial`
+- Connector validation: `needs_source_confirmation`

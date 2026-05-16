@@ -32,6 +32,13 @@ The Codex-triggerable skill lives at:
 codex-skills/multi-batch-machine-troubleshooting/SKILL.md
 ```
 
+The generated flow-map reference skill lives at:
+
+```text
+codex-skills/fault-tree-flow-map/SKILL.md
+fault-tree-flow-skills/
+```
+
 ## Source Policy
 
 Original PPT/PDF/XLSX/PNG files and source extraction intermediates are
@@ -90,6 +97,7 @@ python3 scripts/validate_production_readiness.py --mode pilot
 To build the sanitized pilot delivery package:
 
 ```bash
+python3 scripts/generate_fault_tree_flow_skills.py
 python3 scripts/build_production_package.py
 ```
 

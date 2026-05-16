@@ -1,0 +1,40 @@
+# batch-08 Flow Index
+
+| Device | Issue | Flow File |
+| --- | --- | --- |
+| `built-in-beverage-machine-skill-pack-v1` | 不制冷 | `fault-tree-flow-skills/batch-08/built-in-beverage-machine-skill-pack-v1/built-in-beverage-machine-no-cooling-flow.md` |
+| `built-in-beverage-machine-skill-pack-v1` | 不工作 | `fault-tree-flow-skills/batch-08/built-in-beverage-machine-skill-pack-v1/built-in-beverage-machine-not-working-flow.md` |
+| `built-in-beverage-machine-skill-pack-v1` | 不通电 | `fault-tree-flow-skills/batch-08/built-in-beverage-machine-skill-pack-v1/built-in-beverage-machine-no-power-flow.md` |
+| `built-in-beverage-machine-skill-pack-v1` | 声音问题 | `fault-tree-flow-skills/batch-08/built-in-beverage-machine-skill-pack-v1/built-in-beverage-machine-noise-flow.md` |
+| `built-in-beverage-machine-skill-pack-v1` | 按键问题 | `fault-tree-flow-skills/batch-08/built-in-beverage-machine-skill-pack-v1/built-in-beverage-machine-button-problem-flow.md` |
+| `built-in-beverage-machine-skill-pack-v1` | 显示异常 | `fault-tree-flow-skills/batch-08/built-in-beverage-machine-skill-pack-v1/built-in-beverage-machine-display-error-flow.md` |
+| `built-in-beverage-machine-skill-pack-v1` | 水路/出水问题 | `fault-tree-flow-skills/batch-08/built-in-beverage-machine-skill-pack-v1/built-in-beverage-machine-water-output-flow.md` |
+| `built-in-beverage-machine-skill-pack-v1` | 照明灯不亮 | `fault-tree-flow-skills/batch-08/built-in-beverage-machine-skill-pack-v1/built-in-beverage-machine-light-not-working-flow.md` |
+| `coffee-machine-skill-pack-v1` | 不出咖啡 | `fault-tree-flow-skills/batch-08/coffee-machine-skill-pack-v1/coffee-machine-no-coffee-output-flow.md` |
+| `coffee-machine-skill-pack-v1` | 不出热水 | `fault-tree-flow-skills/batch-08/coffee-machine-skill-pack-v1/coffee-machine-no-hot-water-flow.md` |
+| `coffee-machine-skill-pack-v1` | 不通电/无显示 | `fault-tree-flow-skills/batch-08/coffee-machine-skill-pack-v1/coffee-machine-no-power-flow.md` |
+| `coffee-machine-skill-pack-v1` | 奶泡问题 | `fault-tree-flow-skills/batch-08/coffee-machine-skill-pack-v1/coffee-machine-milk-foam-flow.md` |
+| `coffee-machine-skill-pack-v1` | 异常显示/灯显 | `fault-tree-flow-skills/batch-08/coffee-machine-skill-pack-v1/coffee-machine-display-light-error-flow.md` |
+| `coffee-machine-skill-pack-v1` | 检测不到咖啡豆 | `fault-tree-flow-skills/batch-08/coffee-machine-skill-pack-v1/coffee-machine-coffee-bean-detection-flow.md` |
+| `coffee-machine-skill-pack-v1` | 检测不到水箱/水 | `fault-tree-flow-skills/batch-08/coffee-machine-skill-pack-v1/coffee-machine-water-tank-detection-flow.md` |
+| `coffee-machine-skill-pack-v1` | 清洁 | `fault-tree-flow-skills/batch-08/coffee-machine-skill-pack-v1/coffee-machine-cleaning-flow.md` |
+| `coffee-machine-skill-pack-v1` | 除垢 | `fault-tree-flow-skills/batch-08/coffee-machine-skill-pack-v1/coffee-machine-descaling-flow.md` |
+| `egg-beater-skill-pack-v1` | 不工作/完全不运转 | `fault-tree-flow-skills/batch-08/egg-beater-skill-pack-v1/egg-beater-not-working-flow.md` |
+| `egg-beater-skill-pack-v1` | 声音问题 | `fault-tree-flow-skills/batch-08/egg-beater-skill-pack-v1/egg-beater-noise-flow.md` |
+| `egg-beater-skill-pack-v1` | 工作但不能正常打发 | `fault-tree-flow-skills/batch-08/egg-beater-skill-pack-v1/egg-beater-whipping-abnormal-flow.md` |
+| `egg-beater-skill-pack-v1` | 异味/焦糊味 | `fault-tree-flow-skills/batch-08/egg-beater-skill-pack-v1/egg-beater-smell-burnt-flow.md` |
+| `egg-beater-skill-pack-v1` | 打发桨碰撞/晃动/变形 | `fault-tree-flow-skills/batch-08/egg-beater-skill-pack-v1/egg-beater-beater-attachment-damaged-flow.md` |
+| `egg-beater-skill-pack-v1` | 退桨键无法弹回/按下 | `fault-tree-flow-skills/batch-08/egg-beater-skill-pack-v1/egg-beater-eject-button-stuck-flow.md` |
+| `egg-beater-skill-pack-v1` | 食物加工效果不好 | `fault-tree-flow-skills/batch-08/egg-beater-skill-pack-v1/egg-beater-food-processing-poor-flow.md` |
+| `steam-oven-skill-pack-v1` | 不通电 | `fault-tree-flow-skills/batch-08/steam-oven-skill-pack-v1/steam-oven-no-power-flow.md` |
+| `steam-oven-skill-pack-v1` | 显示异常 | `fault-tree-flow-skills/batch-08/steam-oven-skill-pack-v1/steam-oven-display-error-flow.md` |
+| `steam-oven-skill-pack-v1` | 门问题 | `fault-tree-flow-skills/batch-08/steam-oven-skill-pack-v1/steam-oven-door-problem-flow.md` |
+| `washer-dryer-skill-pack-v1` | 不工作 | `fault-tree-flow-skills/batch-08/washer-dryer-skill-pack-v1/washer-dryer-not-working-flow.md` |
+| `washer-dryer-skill-pack-v1` | 不通电 | `fault-tree-flow-skills/batch-08/washer-dryer-skill-pack-v1/washer-dryer-no-power-flow.md` |
+| `washer-dryer-skill-pack-v1` | 加热异常 | `fault-tree-flow-skills/batch-08/washer-dryer-skill-pack-v1/washer-dryer-heating-abnormal-flow.md` |
+| `washer-dryer-skill-pack-v1` | 声音问题 | `fault-tree-flow-skills/batch-08/washer-dryer-skill-pack-v1/washer-dryer-noise-flow.md` |
+| `washer-dryer-skill-pack-v1` | 按键问题 | `fault-tree-flow-skills/batch-08/washer-dryer-skill-pack-v1/washer-dryer-button-problem-flow.md` |
+| `washer-dryer-skill-pack-v1` | 显示异常 | `fault-tree-flow-skills/batch-08/washer-dryer-skill-pack-v1/washer-dryer-display-error-flow.md` |
+| `washer-dryer-skill-pack-v1` | 水路/出水问题 | `fault-tree-flow-skills/batch-08/washer-dryer-skill-pack-v1/washer-dryer-water-output-flow.md` |
+| `washer-dryer-skill-pack-v1` | 漏水 | `fault-tree-flow-skills/batch-08/washer-dryer-skill-pack-v1/washer-dryer-water-leak-flow.md` |
+| `washer-dryer-skill-pack-v1` | 门问题 | `fault-tree-flow-skills/batch-08/washer-dryer-skill-pack-v1/washer-dryer-door-problem-flow.md` |

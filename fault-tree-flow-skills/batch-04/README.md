@@ -1,0 +1,42 @@
+# batch-04 Flow Index
+
+| Device | Issue | Flow File |
+| --- | --- | --- |
+| `gas-hob-skill-pack-v1` | 保不住火 | `fault-tree-flow-skills/batch-04/gas-hob-skill-pack-v1/gas-hob-flame-goes-out-flow.md` |
+| `gas-hob-skill-pack-v1` | 声音问题 | `fault-tree-flow-skills/batch-04/gas-hob-skill-pack-v1/gas-hob-noise-flow.md` |
+| `gas-hob-skill-pack-v1` | 按键不灵/锁定 | `fault-tree-flow-skills/batch-04/gas-hob-skill-pack-v1/gas-hob-button-lock-flow.md` |
+| `gas-hob-skill-pack-v1` | 显示异常 | `fault-tree-flow-skills/batch-04/gas-hob-skill-pack-v1/gas-hob-display-error-flow.md` |
+| `gas-hob-skill-pack-v1` | 火焰异常 | `fault-tree-flow-skills/batch-04/gas-hob-skill-pack-v1/gas-hob-flame-abnormal-flow.md` |
+| `gas-hob-skill-pack-v1` | 点不着火/点火困难 | `fault-tree-flow-skills/batch-04/gas-hob-skill-pack-v1/gas-hob-no-ignition-flow.md` |
+| `gas-hob-skill-pack-v1` | 点火时间长 | `fault-tree-flow-skills/batch-04/gas-hob-skill-pack-v1/gas-hob-slow-ignition-flow.md` |
+| `gas-hob-skill-pack-v1` | 烟机联动 | `fault-tree-flow-skills/batch-04/gas-hob-skill-pack-v1/gas-hob-hood-linkage-flow.md` |
+| `oven-skill-pack-v1` | 不通电 | `fault-tree-flow-skills/batch-04/oven-skill-pack-v1/oven-no-power-flow.md` |
+| `oven-skill-pack-v1` | 加热异常 | `fault-tree-flow-skills/batch-04/oven-skill-pack-v1/oven-heating-abnormal-flow.md` |
+| `oven-skill-pack-v1` | 按键问题 | `fault-tree-flow-skills/batch-04/oven-skill-pack-v1/oven-button-problem-flow.md` |
+| `oven-skill-pack-v1` | 显示异常 | `fault-tree-flow-skills/batch-04/oven-skill-pack-v1/oven-display-error-flow.md` |
+| `range-hood-07-v1-0-skill-pack-v1` | 不工作 | `fault-tree-flow-skills/batch-04/range-hood-07-v1-0-skill-pack-v1/range-hood-07-v1-0-not-working-flow.md` |
+| `range-hood-07-v1-0-skill-pack-v1` | 不通电 | `fault-tree-flow-skills/batch-04/range-hood-07-v1-0-skill-pack-v1/range-hood-07-v1-0-no-power-flow.md` |
+| `range-hood-07-v1-0-skill-pack-v1` | 吸力不足 | `fault-tree-flow-skills/batch-04/range-hood-07-v1-0-skill-pack-v1/range-hood-07-v1-0-weak-suction-flow.md` |
+| `range-hood-07-v1-0-skill-pack-v1` | 声音问题 | `fault-tree-flow-skills/batch-04/range-hood-07-v1-0-skill-pack-v1/range-hood-07-v1-0-noise-flow.md` |
+| `range-hood-07-v1-0-skill-pack-v1` | 安装操作 | `fault-tree-flow-skills/batch-04/range-hood-07-v1-0-skill-pack-v1/range-hood-07-v1-0-installation-operation-flow.md` |
+| `range-hood-07-v1-0-skill-pack-v1` | 按键问题 | `fault-tree-flow-skills/batch-04/range-hood-07-v1-0-skill-pack-v1/range-hood-07-v1-0-button-problem-flow.md` |
+| `range-hood-07-v1-0-skill-pack-v1` | 显示异常 | `fault-tree-flow-skills/batch-04/range-hood-07-v1-0-skill-pack-v1/range-hood-07-v1-0-display-error-flow.md` |
+| `range-hood-07-v1-0-skill-pack-v1` | 清洁/除垢 | `fault-tree-flow-skills/batch-04/range-hood-07-v1-0-skill-pack-v1/range-hood-07-v1-0-cleaning-descaling-flow.md` |
+| `range-hood-07-v1-0-skill-pack-v1` | 照明灯不亮 | `fault-tree-flow-skills/batch-04/range-hood-07-v1-0-skill-pack-v1/range-hood-07-v1-0-light-not-working-flow.md` |
+| `range-hood-07-v1-0-skill-pack-v1` | 门问题 | `fault-tree-flow-skills/batch-04/range-hood-07-v1-0-skill-pack-v1/range-hood-07-v1-0-door-problem-flow.md` |
+| `range-hood-skill-pack-v1` | 不工作 | `fault-tree-flow-skills/batch-04/range-hood-skill-pack-v1/range-hood-not-working-flow.md` |
+| `range-hood-skill-pack-v1` | 吸力不足 | `fault-tree-flow-skills/batch-04/range-hood-skill-pack-v1/range-hood-weak-suction-flow.md` |
+| `range-hood-skill-pack-v1` | 声音问题 | `fault-tree-flow-skills/batch-04/range-hood-skill-pack-v1/range-hood-noise-flow.md` |
+| `range-hood-skill-pack-v1` | 按键问题 | `fault-tree-flow-skills/batch-04/range-hood-skill-pack-v1/range-hood-button-problem-flow.md` |
+| `range-hood-skill-pack-v1` | 显示异常 | `fault-tree-flow-skills/batch-04/range-hood-skill-pack-v1/range-hood-display-error-flow.md` |
+| `range-hood-skill-pack-v1` | 清洁/除垢 | `fault-tree-flow-skills/batch-04/range-hood-skill-pack-v1/range-hood-cleaning-descaling-flow.md` |
+| `range-hood-skill-pack-v1` | 照明灯不亮 | `fault-tree-flow-skills/batch-04/range-hood-skill-pack-v1/range-hood-light-not-working-flow.md` |
+| `range-hood-skill-pack-v1` | 门问题 | `fault-tree-flow-skills/batch-04/range-hood-skill-pack-v1/range-hood-door-problem-flow.md` |
+| `steam-oven-skill-pack-v1` | 不工作 | `fault-tree-flow-skills/batch-04/steam-oven-skill-pack-v1/steam-oven-not-working-flow.md` |
+| `steam-oven-skill-pack-v1` | 不通电 | `fault-tree-flow-skills/batch-04/steam-oven-skill-pack-v1/steam-oven-no-power-flow.md` |
+| `steam-oven-skill-pack-v1` | 按键问题 | `fault-tree-flow-skills/batch-04/steam-oven-skill-pack-v1/steam-oven-button-problem-flow.md` |
+| `steam-oven-skill-pack-v1` | 显示异常 | `fault-tree-flow-skills/batch-04/steam-oven-skill-pack-v1/steam-oven-display-error-flow.md` |
+| `steam-oven-skill-pack-v1` | 水路/出水问题 | `fault-tree-flow-skills/batch-04/steam-oven-skill-pack-v1/steam-oven-water-output-flow.md` |
+| `steam-oven-skill-pack-v1` | 漏水 | `fault-tree-flow-skills/batch-04/steam-oven-skill-pack-v1/steam-oven-water-leak-flow.md` |
+| `steam-oven-skill-pack-v1` | 照明灯不亮 | `fault-tree-flow-skills/batch-04/steam-oven-skill-pack-v1/steam-oven-light-not-working-flow.md` |
+| `steam-oven-skill-pack-v1` | 门问题 | `fault-tree-flow-skills/batch-04/steam-oven-skill-pack-v1/steam-oven-door-problem-flow.md` |

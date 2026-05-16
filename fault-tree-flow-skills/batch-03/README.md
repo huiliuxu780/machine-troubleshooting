@@ -1,0 +1,47 @@
+# batch-03 Flow Index
+
+| Device | Issue | Flow File |
+| --- | --- | --- |
+| `coffee-machine-skill-pack-v1` | 不出咖啡 | `fault-tree-flow-skills/batch-03/coffee-machine-skill-pack-v1/coffee-machine-no-coffee-output-flow.md` |
+| `coffee-machine-skill-pack-v1` | 不出热水 | `fault-tree-flow-skills/batch-03/coffee-machine-skill-pack-v1/coffee-machine-no-hot-water-flow.md` |
+| `coffee-machine-skill-pack-v1` | 不通电/无显示 | `fault-tree-flow-skills/batch-03/coffee-machine-skill-pack-v1/coffee-machine-no-power-flow.md` |
+| `coffee-machine-skill-pack-v1` | 奶泡问题 | `fault-tree-flow-skills/batch-03/coffee-machine-skill-pack-v1/coffee-machine-milk-foam-flow.md` |
+| `coffee-machine-skill-pack-v1` | 异常显示/灯显 | `fault-tree-flow-skills/batch-03/coffee-machine-skill-pack-v1/coffee-machine-display-light-error-flow.md` |
+| `coffee-machine-skill-pack-v1` | 检测不到咖啡豆 | `fault-tree-flow-skills/batch-03/coffee-machine-skill-pack-v1/coffee-machine-coffee-bean-detection-flow.md` |
+| `coffee-machine-skill-pack-v1` | 检测不到水箱/水 | `fault-tree-flow-skills/batch-03/coffee-machine-skill-pack-v1/coffee-machine-water-tank-detection-flow.md` |
+| `coffee-machine-skill-pack-v1` | 清洁 | `fault-tree-flow-skills/batch-03/coffee-machine-skill-pack-v1/coffee-machine-cleaning-flow.md` |
+| `coffee-machine-skill-pack-v1` | 除垢 | `fault-tree-flow-skills/batch-03/coffee-machine-skill-pack-v1/coffee-machine-descaling-flow.md` |
+| `dishwasher-skill-pack-v1` | 不工作 | `fault-tree-flow-skills/batch-03/dishwasher-skill-pack-v1/dishwasher-not-working-flow.md` |
+| `dishwasher-skill-pack-v1` | 不通电 | `fault-tree-flow-skills/batch-03/dishwasher-skill-pack-v1/dishwasher-no-power-flow.md` |
+| `dishwasher-skill-pack-v1` | 加热异常 | `fault-tree-flow-skills/batch-03/dishwasher-skill-pack-v1/dishwasher-heating-abnormal-flow.md` |
+| `dishwasher-skill-pack-v1` | 声音问题 | `fault-tree-flow-skills/batch-03/dishwasher-skill-pack-v1/dishwasher-noise-flow.md` |
+| `dishwasher-skill-pack-v1` | 按键问题 | `fault-tree-flow-skills/batch-03/dishwasher-skill-pack-v1/dishwasher-button-problem-flow.md` |
+| `dishwasher-skill-pack-v1` | 显示异常 | `fault-tree-flow-skills/batch-03/dishwasher-skill-pack-v1/dishwasher-display-error-flow.md` |
+| `dishwasher-skill-pack-v1` | 水路/出水问题 | `fault-tree-flow-skills/batch-03/dishwasher-skill-pack-v1/dishwasher-water-output-flow.md` |
+| `dishwasher-skill-pack-v1` | 漏水 | `fault-tree-flow-skills/batch-03/dishwasher-skill-pack-v1/dishwasher-water-leak-flow.md` |
+| `dishwasher-skill-pack-v1` | 门问题 | `fault-tree-flow-skills/batch-03/dishwasher-skill-pack-v1/dishwasher-door-problem-flow.md` |
+| `microwave-oven-skill-pack-v1` | 不工作 | `fault-tree-flow-skills/batch-03/microwave-oven-skill-pack-v1/microwave-oven-not-working-flow.md` |
+| `microwave-oven-skill-pack-v1` | 不通电 | `fault-tree-flow-skills/batch-03/microwave-oven-skill-pack-v1/microwave-oven-no-power-flow.md` |
+| `microwave-oven-skill-pack-v1` | 加热异常 | `fault-tree-flow-skills/batch-03/microwave-oven-skill-pack-v1/microwave-oven-heating-abnormal-flow.md` |
+| `microwave-oven-skill-pack-v1` | 声音问题 | `fault-tree-flow-skills/batch-03/microwave-oven-skill-pack-v1/microwave-oven-noise-flow.md` |
+| `microwave-oven-skill-pack-v1` | 按键问题 | `fault-tree-flow-skills/batch-03/microwave-oven-skill-pack-v1/microwave-oven-button-problem-flow.md` |
+| `microwave-oven-skill-pack-v1` | 显示异常 | `fault-tree-flow-skills/batch-03/microwave-oven-skill-pack-v1/microwave-oven-display-error-flow.md` |
+| `microwave-oven-skill-pack-v1` | 漏水 | `fault-tree-flow-skills/batch-03/microwave-oven-skill-pack-v1/microwave-oven-water-leak-flow.md` |
+| `microwave-oven-skill-pack-v1` | 门问题 | `fault-tree-flow-skills/batch-03/microwave-oven-skill-pack-v1/microwave-oven-door-problem-flow.md` |
+| `refrigeration-product-skill-pack-v1` | 不制冷 | `fault-tree-flow-skills/batch-03/refrigeration-product-skill-pack-v1/refrigeration-product-no-cooling-flow.md` |
+| `refrigeration-product-skill-pack-v1` | 不工作 | `fault-tree-flow-skills/batch-03/refrigeration-product-skill-pack-v1/refrigeration-product-not-working-flow.md` |
+| `refrigeration-product-skill-pack-v1` | 不通电 | `fault-tree-flow-skills/batch-03/refrigeration-product-skill-pack-v1/refrigeration-product-no-power-flow.md` |
+| `refrigeration-product-skill-pack-v1` | 声音问题 | `fault-tree-flow-skills/batch-03/refrigeration-product-skill-pack-v1/refrigeration-product-noise-flow.md` |
+| `refrigeration-product-skill-pack-v1` | 报警 | `fault-tree-flow-skills/batch-03/refrigeration-product-skill-pack-v1/refrigeration-product-alarm-flow.md` |
+| `refrigeration-product-skill-pack-v1` | 按键问题 | `fault-tree-flow-skills/batch-03/refrigeration-product-skill-pack-v1/refrigeration-product-button-problem-flow.md` |
+| `refrigeration-product-skill-pack-v1` | 显示异常 | `fault-tree-flow-skills/batch-03/refrigeration-product-skill-pack-v1/refrigeration-product-display-error-flow.md` |
+| `refrigeration-product-skill-pack-v1` | 漏水 | `fault-tree-flow-skills/batch-03/refrigeration-product-skill-pack-v1/refrigeration-product-water-leak-flow.md` |
+| `refrigeration-product-skill-pack-v1` | 照明灯不亮 | `fault-tree-flow-skills/batch-03/refrigeration-product-skill-pack-v1/refrigeration-product-light-not-working-flow.md` |
+| `refrigeration-product-skill-pack-v1` | 配件/附件 | `fault-tree-flow-skills/batch-03/refrigeration-product-skill-pack-v1/refrigeration-product-accessory-flow.md` |
+| `refrigeration-product-skill-pack-v1` | 门问题 | `fault-tree-flow-skills/batch-03/refrigeration-product-skill-pack-v1/refrigeration-product-door-problem-flow.md` |
+| `warming-drawer-skill-pack-v1` | 不工作 | `fault-tree-flow-skills/batch-03/warming-drawer-skill-pack-v1/warming-drawer-not-working-flow.md` |
+| `warming-drawer-skill-pack-v1` | 不通电 | `fault-tree-flow-skills/batch-03/warming-drawer-skill-pack-v1/warming-drawer-no-power-flow.md` |
+| `warming-drawer-skill-pack-v1` | 加热异常 | `fault-tree-flow-skills/batch-03/warming-drawer-skill-pack-v1/warming-drawer-heating-abnormal-flow.md` |
+| `warming-drawer-skill-pack-v1` | 按键问题 | `fault-tree-flow-skills/batch-03/warming-drawer-skill-pack-v1/warming-drawer-button-problem-flow.md` |
+| `warming-drawer-skill-pack-v1` | 照明灯不亮 | `fault-tree-flow-skills/batch-03/warming-drawer-skill-pack-v1/warming-drawer-light-not-working-flow.md` |
+| `warming-drawer-skill-pack-v1` | 门问题 | `fault-tree-flow-skills/batch-03/warming-drawer-skill-pack-v1/warming-drawer-door-problem-flow.md` |

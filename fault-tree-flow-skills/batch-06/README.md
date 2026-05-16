@@ -1,0 +1,47 @@
+# batch-06 Flow Index
+
+| Device | Issue | Flow File |
+| --- | --- | --- |
+| `combi-microwave-steam-oven-skill-pack-v1` | 不工作 | `fault-tree-flow-skills/batch-06/combi-microwave-steam-oven-skill-pack-v1/combi-microwave-steam-oven-not-working-flow.md` |
+| `combi-microwave-steam-oven-skill-pack-v1` | 不通电 | `fault-tree-flow-skills/batch-06/combi-microwave-steam-oven-skill-pack-v1/combi-microwave-steam-oven-no-power-flow.md` |
+| `combi-microwave-steam-oven-skill-pack-v1` | 加热异常 | `fault-tree-flow-skills/batch-06/combi-microwave-steam-oven-skill-pack-v1/combi-microwave-steam-oven-heating-abnormal-flow.md` |
+| `combi-microwave-steam-oven-skill-pack-v1` | 声音问题 | `fault-tree-flow-skills/batch-06/combi-microwave-steam-oven-skill-pack-v1/combi-microwave-steam-oven-noise-flow.md` |
+| `combi-microwave-steam-oven-skill-pack-v1` | 按键问题 | `fault-tree-flow-skills/batch-06/combi-microwave-steam-oven-skill-pack-v1/combi-microwave-steam-oven-button-problem-flow.md` |
+| `combi-microwave-steam-oven-skill-pack-v1` | 显示异常 | `fault-tree-flow-skills/batch-06/combi-microwave-steam-oven-skill-pack-v1/combi-microwave-steam-oven-display-error-flow.md` |
+| `combi-microwave-steam-oven-skill-pack-v1` | 漏水 | `fault-tree-flow-skills/batch-06/combi-microwave-steam-oven-skill-pack-v1/combi-microwave-steam-oven-water-leak-flow.md` |
+| `combi-microwave-steam-oven-skill-pack-v1` | 门问题 | `fault-tree-flow-skills/batch-06/combi-microwave-steam-oven-skill-pack-v1/combi-microwave-steam-oven-door-problem-flow.md` |
+| `dryer-skill-pack-v1` | 不工作 | `fault-tree-flow-skills/batch-06/dryer-skill-pack-v1/dryer-not-working-flow.md` |
+| `dryer-skill-pack-v1` | 不通电 | `fault-tree-flow-skills/batch-06/dryer-skill-pack-v1/dryer-no-power-flow.md` |
+| `dryer-skill-pack-v1` | 声音问题 | `fault-tree-flow-skills/batch-06/dryer-skill-pack-v1/dryer-noise-flow.md` |
+| `dryer-skill-pack-v1` | 按键问题 | `fault-tree-flow-skills/batch-06/dryer-skill-pack-v1/dryer-button-problem-flow.md` |
+| `dryer-skill-pack-v1` | 显示异常 | `fault-tree-flow-skills/batch-06/dryer-skill-pack-v1/dryer-display-error-flow.md` |
+| `dryer-skill-pack-v1` | 漏水 | `fault-tree-flow-skills/batch-06/dryer-skill-pack-v1/dryer-water-leak-flow.md` |
+| `dryer-skill-pack-v1` | 照明灯不亮 | `fault-tree-flow-skills/batch-06/dryer-skill-pack-v1/dryer-light-not-working-flow.md` |
+| `dryer-skill-pack-v1` | 门问题 | `fault-tree-flow-skills/batch-06/dryer-skill-pack-v1/dryer-door-problem-flow.md` |
+| `home-connect-consultation-skill-pack-v1` | APP下载/账号 | `fault-tree-flow-skills/batch-06/home-connect-consultation-skill-pack-v1/home-connect-consultation-app-account-flow.md` |
+| `home-connect-consultation-skill-pack-v1` | 安装操作 | `fault-tree-flow-skills/batch-06/home-connect-consultation-skill-pack-v1/home-connect-consultation-installation-operation-flow.md` |
+| `home-connect-consultation-skill-pack-v1` | 显示异常 | `fault-tree-flow-skills/batch-06/home-connect-consultation-skill-pack-v1/home-connect-consultation-display-error-flow.md` |
+| `home-connect-consultation-skill-pack-v1` | 软件升级 | `fault-tree-flow-skills/batch-06/home-connect-consultation-skill-pack-v1/home-connect-consultation-software-upgrade-flow.md` |
+| `home-connect-consultation-skill-pack-v1` | 远程控制 | `fault-tree-flow-skills/batch-06/home-connect-consultation-skill-pack-v1/home-connect-consultation-remote-control-flow.md` |
+| `home-connect-consultation-skill-pack-v1` | 通知问题 | `fault-tree-flow-skills/batch-06/home-connect-consultation-skill-pack-v1/home-connect-consultation-notification-flow.md` |
+| `home-connect-consultation-skill-pack-v1` | 配对/连接问题 | `fault-tree-flow-skills/batch-06/home-connect-consultation-skill-pack-v1/home-connect-consultation-pairing-connection-flow.md` |
+| `washer-dryer-skill-pack-v1` | 不工作 | `fault-tree-flow-skills/batch-06/washer-dryer-skill-pack-v1/washer-dryer-not-working-flow.md` |
+| `washer-dryer-skill-pack-v1` | 不通电 | `fault-tree-flow-skills/batch-06/washer-dryer-skill-pack-v1/washer-dryer-no-power-flow.md` |
+| `washer-dryer-skill-pack-v1` | 加热异常 | `fault-tree-flow-skills/batch-06/washer-dryer-skill-pack-v1/washer-dryer-heating-abnormal-flow.md` |
+| `washer-dryer-skill-pack-v1` | 声音问题 | `fault-tree-flow-skills/batch-06/washer-dryer-skill-pack-v1/washer-dryer-noise-flow.md` |
+| `washer-dryer-skill-pack-v1` | 报警 | `fault-tree-flow-skills/batch-06/washer-dryer-skill-pack-v1/washer-dryer-alarm-flow.md` |
+| `washer-dryer-skill-pack-v1` | 按键问题 | `fault-tree-flow-skills/batch-06/washer-dryer-skill-pack-v1/washer-dryer-button-problem-flow.md` |
+| `washer-dryer-skill-pack-v1` | 显示异常 | `fault-tree-flow-skills/batch-06/washer-dryer-skill-pack-v1/washer-dryer-display-error-flow.md` |
+| `washer-dryer-skill-pack-v1` | 水路/出水问题 | `fault-tree-flow-skills/batch-06/washer-dryer-skill-pack-v1/washer-dryer-water-output-flow.md` |
+| `washer-dryer-skill-pack-v1` | 漏水 | `fault-tree-flow-skills/batch-06/washer-dryer-skill-pack-v1/washer-dryer-water-leak-flow.md` |
+| `washer-dryer-skill-pack-v1` | 照明灯不亮 | `fault-tree-flow-skills/batch-06/washer-dryer-skill-pack-v1/washer-dryer-light-not-working-flow.md` |
+| `washer-dryer-skill-pack-v1` | 配件/附件 | `fault-tree-flow-skills/batch-06/washer-dryer-skill-pack-v1/washer-dryer-accessory-flow.md` |
+| `washer-dryer-skill-pack-v1` | 门问题 | `fault-tree-flow-skills/batch-06/washer-dryer-skill-pack-v1/washer-dryer-door-problem-flow.md` |
+| `wine-cabinet-skill-pack-v1` | 不制冷 | `fault-tree-flow-skills/batch-06/wine-cabinet-skill-pack-v1/wine-cabinet-no-cooling-flow.md` |
+| `wine-cabinet-skill-pack-v1` | 声音问题 | `fault-tree-flow-skills/batch-06/wine-cabinet-skill-pack-v1/wine-cabinet-noise-flow.md` |
+| `wine-cabinet-skill-pack-v1` | 报警 | `fault-tree-flow-skills/batch-06/wine-cabinet-skill-pack-v1/wine-cabinet-alarm-flow.md` |
+| `wine-cabinet-skill-pack-v1` | 按键问题 | `fault-tree-flow-skills/batch-06/wine-cabinet-skill-pack-v1/wine-cabinet-button-problem-flow.md` |
+| `wine-cabinet-skill-pack-v1` | 显示异常 | `fault-tree-flow-skills/batch-06/wine-cabinet-skill-pack-v1/wine-cabinet-display-error-flow.md` |
+| `wine-cabinet-skill-pack-v1` | 漏水 | `fault-tree-flow-skills/batch-06/wine-cabinet-skill-pack-v1/wine-cabinet-water-leak-flow.md` |
+| `wine-cabinet-skill-pack-v1` | 照明灯不亮 | `fault-tree-flow-skills/batch-06/wine-cabinet-skill-pack-v1/wine-cabinet-light-not-working-flow.md` |
+| `wine-cabinet-skill-pack-v1` | 门问题 | `fault-tree-flow-skills/batch-06/wine-cabinet-skill-pack-v1/wine-cabinet-door-problem-flow.md` |

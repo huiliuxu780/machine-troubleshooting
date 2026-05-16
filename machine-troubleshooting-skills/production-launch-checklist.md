@@ -5,6 +5,7 @@ Use this checklist when moving the generated Skill Packs into a real support wor
 ## Minimum Go-Live Gate
 
 - Run `python3 scripts/validate_production_readiness.py --mode pilot`.
+- Run `python3 scripts/generate_fault_tree_flow_skills.py`.
 - Confirm `Blockers: 0` in `machine-troubleshooting-skills/production-readiness.md`.
 - Run `python3 scripts/build_production_package.py`.
 - Confirm `machine-troubleshooting-skills/dist/production-pilot-package.zip` exists and passes ZIP integrity.

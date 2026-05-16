@@ -24,6 +24,7 @@ SOURCE_ONLY_PREFIXES = (
 PACKAGE_PREFIXES = (
     "Multi Batch Skill Plan.md",
     "codex-skills/",
+    "fault-tree-flow-skills/",
     "machine-troubleshooting-skills/",
     "scripts/",
     "source-ppts/README.md",
