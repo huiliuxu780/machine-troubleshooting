@@ -6,6 +6,9 @@ Use this checklist when moving the generated Skill Packs into a real support wor
 
 - Run `python3 scripts/validate_production_readiness.py --mode pilot`.
 - Confirm `Blockers: 0` in `machine-troubleshooting-skills/production-readiness.md`.
+- Run `python3 scripts/build_production_package.py`.
+- Confirm `machine-troubleshooting-skills/dist/production-pilot-package.zip` exists and passes ZIP integrity.
+- Confirm `machine-troubleshooting-skills/release-manifest.md` records zero pilot blockers.
 - Confirm the pilot owner accepts the warnings for `partial` conversion and metadata-only PNG references.
 - Confirm operators can see source file, extracted text file, target skill, action type, and `needs_source_confirmation`.
 
@@ -37,6 +40,7 @@ The runtime wrapper should persist these fields for every case:
 
 ## Operator Rules
 
+- Follow `machine-troubleshooting-skills/production-operator-manual.md`.
 - Ask one question at a time.
 - Do not skip source confirmation for partial flows.
 - Do not auto-dispatch from generated output alone.

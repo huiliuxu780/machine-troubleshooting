@@ -54,8 +54,10 @@ machine-troubleshooting-skills/source-ingestion-report.md
 machine-troubleshooting-skills/generated-batches-index.md
 machine-troubleshooting-skills/production-runbook.md
 machine-troubleshooting-skills/production-launch-checklist.md
+machine-troubleshooting-skills/production-operator-manual.md
 machine-troubleshooting-skills/production-readiness.md
 machine-troubleshooting-skills/production-readiness-strict.md
+machine-troubleshooting-skills/release-manifest.md
 ```
 
 ## Generated Full-Source Pass
@@ -83,6 +85,18 @@ Before using the packs in a controlled production pilot, run:
 
 ```bash
 python3 scripts/validate_production_readiness.py --mode pilot
+```
+
+To build the sanitized pilot delivery package:
+
+```bash
+python3 scripts/build_production_package.py
+```
+
+The package is written to:
+
+```text
+machine-troubleshooting-skills/dist/production-pilot-package.zip
 ```
 
 Run `python3 scripts/generate_skill_packs.py` only in a local workspace where
